@@ -1,0 +1,32 @@
+# Android / Gradle build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+build/
+.gradle/
+local.properties
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Exclude raw / copyrighted / large audio captures
+*.wav
+*.flac
+*.alac
+*.m4a
+*.mp3
+*.pcm
+
+# Exclude raw unredacted device dumps & local extraction staging
+*_raw_unredacted*.txt
+extracted_evidence/
