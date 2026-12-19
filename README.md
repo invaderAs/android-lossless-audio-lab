@@ -30,18 +30,37 @@ This repository is an ongoing, evidence-driven engineering lab notebook investig
 
 ## Pipeline Under Investigation
 
-```mermaid
-flowchart LR
-    subgraph Default["Android Audio Pipeline"]
-        A1[Apple Music] --> A2[AudioTrack] --> A3[AudioFlinger / Policy] --> A4[HAL / Kernel USB] --> A5[AUDIOCULAR D07]
-    end
+## Pipeline Under Investigation
 
-    subgraph Questions["Key Checkpoints to Measure"]
-        Q1["1. Submitted track rate & format?"] -.-> A2
-        Q2["2. Fixed mixer resampling?"] -.-> A3
-        Q3["3. Native direct USB path or UAC2 clock?"] -.-> A4
-    end
+> **Disclaimer:** This flowchart represents the *expected* audio pipeline under investigation and is **not final**—it will be updated as research continues and new empirical findings emerge.
+
+```text
+┌────────────────────────────┐
+│        Apple Music         │   Source app (com.apple.android.music)
+└────────────────────────────┘
+              │
+              ▼
+┌────────────────────────────┐
+│         AudioTrack         │ ◄── [1] Submitted track rate & format?
+└────────────────────────────┘
+              │
+              ▼
+┌────────────────────────────┐
+│   AudioFlinger & Policy    │ ◄── [2] Fixed mixer resampling?
+└────────────────────────────┘
+              │
+              ▼
+┌────────────────────────────┐
+│      HAL & Kernel USB      │ ◄── [3] Native direct USB path or UAC2 clock?
+└────────────────────────────┘
+              │
+              ▼
+┌────────────────────────────┐
+│       AUDIOCULAR D07       │   External USB Audio Class 2.0 DAC
+└────────────────────────────┘
 ```
+
+
 
 ---
 
