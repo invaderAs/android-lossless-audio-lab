@@ -30,8 +30,6 @@ This repository is an ongoing, evidence-driven engineering lab notebook investig
 
 ## Pipeline Under Investigation
 
-## Pipeline Under Investigation
-
 > **Disclaimer:** This flowchart represents the *expected* audio pipeline under investigation and is **not final**—it will be updated as research continues and new empirical findings emerge.
 
 ```text
