@@ -1,0 +1,133 @@
+# Sanitized Verbatim AudioFlinger Excerpts (5 Active Apple Music Runs)
+# Device: Infinix X6832 (Stock Android 13, API 33) — 3.5 mm Wired Headset Route
+# Note: Unrelated processes, inactive threads, and ASCII signal-power plots omitted.
+
+================================================================================
+Run 1 (44.1 kHz - PCM16) | Track ID: 4612
+================================================================================
+Output thread 0xb400006fc9ede820, name AudioOut_15, tid 1490, type 0 (MIXER):
+  I/O handle: 21
+  Standby: no
+  RT thread: yes
+  Sample rate: 48000 Hz
+  HAL frame count: 2048
+  HAL format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  HAL buffer size: 16384 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  Processing frame size: 8 bytes
+  Pending config events: none
+  Output devices: 0x4 (AUDIO_DEVICE_OUT_WIRED_HEADSET)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  AudioStreamOut: 0xb400006d7263a790 flags 0x8 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+  1 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+           4612    yes   8436   47121    6999 A  0x000 00000001 00000003  44100  3   1  0   -15     0     0     0  00132DCC  11025   11025 A         0        0  370.66 t
+  0 Effect Chains
+
+================================================================================
+Run 2 (44.1 kHz - PCM_FLOAT, 24/44.1 track) | Track ID: 4618
+================================================================================
+Output thread 0xb400006fc9ede820, name AudioOut_15, tid 1490, type 0 (MIXER):
+  I/O handle: 21
+  Standby: no
+  RT thread: yes
+  Sample rate: 48000 Hz
+  HAL frame count: 2048
+  HAL format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  HAL buffer size: 16384 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  Processing frame size: 8 bytes
+  Pending config events: none
+  Output devices: 0x4 (AUDIO_DEVICE_OUT_WIRED_HEADSET)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  AudioStreamOut: 0xb400006d7263a790 flags 0x8 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+  1 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+           4618    yes   8436   47121    7007 A  0x000 00000005 00000003  44100  3   1  0   -15     0     0     0  002CA540  11025   11025 A         0        0  365.77 t
+  0 Effect Chains
+
+================================================================================
+Run 3 (44.1 kHz - PCM_FLOAT, repeat) | Track ID: 4622
+================================================================================
+Output thread 0xb400006fc9ede820, name AudioOut_15, tid 1490, type 0 (MIXER):
+  I/O handle: 21
+  Standby: no
+  RT thread: yes
+  Sample rate: 48000 Hz
+  HAL frame count: 2048
+  HAL format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  HAL buffer size: 16384 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  Processing frame size: 8 bytes
+  Pending config events: none
+  Output devices: 0x4 (AUDIO_DEVICE_OUT_WIRED_HEADSET)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  AudioStreamOut: 0xb400006d7263a790 flags 0x8 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+  1 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+           4622    yes   8436   47121    7011 A  0x000 00000005 00000003  44100  3   1  0   -15     0     0     0  0011BE4C  11025   11025 A         0        0  371.52 t
+  0 Effect Chains
+
+================================================================================
+Run 4 (48.0 kHz - PCM_FLOAT) | Track ID: 4613
+================================================================================
+Output thread 0xb400006fc9ede820, name AudioOut_15, tid 1490, type 0 (MIXER):
+  I/O handle: 21
+  Standby: no
+  RT thread: yes
+  Sample rate: 48000 Hz
+  HAL frame count: 2048
+  HAL format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  HAL buffer size: 16384 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  Processing frame size: 8 bytes
+  Pending config events: none
+  Output devices: 0x4 (AUDIO_DEVICE_OUT_WIRED_HEADSET)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  AudioStreamOut: 0xb400006d7263a790 flags 0x8 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+  1 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+           4613    yes   8436   47121    7000 A  0x000 00000005 00000003  48000  3   1  0   -15     0     0     0  00115800  12000   12000 A         0        0  372.03 t
+  0 Effect Chains
+
+================================================================================
+Run 5 (96.0 kHz - PCM_FLOAT) | Track ID: 4609
+================================================================================
+Output thread 0xb400006fc9ede820, name AudioOut_15, tid 1490, type 0 (MIXER):
+  I/O handle: 21
+  Standby: no
+  RT thread: yes
+  Sample rate: 48000 Hz
+  HAL frame count: 2048
+  HAL format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  HAL buffer size: 16384 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x3 (AUDIO_FORMAT_PCM_32_BIT)
+  Processing frame size: 8 bytes
+  Pending config events: none
+  Output devices: 0x4 (AUDIO_DEVICE_OUT_WIRED_HEADSET)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  AudioStreamOut: 0xb400006d7263a790 flags 0x8 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+  1 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+           4609    yes   8436   47121    6996 A  0x000 00000005 00000003  96000  3   1  0   -15     0     0     0  00813000  24000   24000 A         0        0  371.70 t
+  0 Effect Chains
+
+# Android AOSP Audio Format Reference:
+# 0x00000001 = AUDIO_FORMAT_PCM_16_BIT
+# 0x00000003 = AUDIO_FORMAT_PCM_32_BIT
+# 0x00000005 = AUDIO_FORMAT_PCM_FLOAT

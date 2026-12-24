@@ -1,0 +1,83 @@
+# Sanitized Verbatim AudioPolicy Excerpts (5 Paired Apple Music Runs)
+# Device: Infinix X6832 (Stock Android 13, API 33) — 3.5 mm Wired Headset Route
+# Note: Unrelated packages, inactive ports, and device identifiers omitted.
+
+================================================================================
+Run 1 (44.1 kHz - PCM16) | Active Port ID: 6999
+================================================================================
+  2. Port ID: 5; I/O handle: 21; Latency: 85; 0x0008 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+     AUDIO_FORMAT_PCM_32_BIT; 48000; Channel mask: 0x3
+     Devices: {AUDIO_DEVICE_OUT_WIRED_HEADSET, @:}
+     Global active count: 1
+   - AudioTrack clients (1):
+      1. Port ID: 6999; Session ID: 47121; uid 10471; State: Active
+         AUDIO_FORMAT_PCM_16_BIT; 44100; Channel mask: 0x3
+         Attributes: { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_MEDIA Source: AUDIO_SOURCE_INVALID Flags: 0xa00 Tags:  }
+         Stream: 3; Flags: 00000008; Refcount: 1
+         DAP Primary Mix: 0x0
+   - Package Capture Policy:
+  - uid=10471, allowPlaybackCapture=true , packageName=com.apple.android.music
+
+================================================================================
+Run 2 (44.1 kHz - PCM_FLOAT, 24/44.1 track) | Active Port ID: 7007
+================================================================================
+  2. Port ID: 5; I/O handle: 21; Latency: 85; 0x0008 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+     AUDIO_FORMAT_PCM_32_BIT; 48000; Channel mask: 0x3
+     Devices: {AUDIO_DEVICE_OUT_WIRED_HEADSET, @:}
+     Global active count: 1
+   - AudioTrack clients (1):
+      1. Port ID: 7007; Session ID: 47121; uid 10471; State: Active
+         AUDIO_FORMAT_PCM_FLOAT; 44100; Channel mask: 0x3
+         Attributes: { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_MEDIA Source: AUDIO_SOURCE_INVALID Flags: 0xa00 Tags:  }
+         Stream: 3; Flags: 00000008; Refcount: 1
+         DAP Primary Mix: 0x0
+   - Package Capture Policy:
+  - uid=10471, allowPlaybackCapture=true , packageName=com.apple.android.music
+
+================================================================================
+Run 3 (44.1 kHz - PCM_FLOAT, repeat) | Active Port ID: 7011
+================================================================================
+  2. Port ID: 5; I/O handle: 21; Latency: 85; 0x0008 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+     AUDIO_FORMAT_PCM_32_BIT; 48000; Channel mask: 0x3
+     Devices: {AUDIO_DEVICE_OUT_WIRED_HEADSET, @:}
+     Global active count: 1
+   - AudioTrack clients (1):
+      1. Port ID: 7011; Session ID: 47121; uid 10471; State: Active
+         AUDIO_FORMAT_PCM_FLOAT; 44100; Channel mask: 0x3
+         Attributes: { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_MEDIA Source: AUDIO_SOURCE_INVALID Flags: 0xa00 Tags:  }
+         Stream: 3; Flags: 00000008; Refcount: 1
+         DAP Primary Mix: 0x0
+   - Package Capture Policy:
+  - uid=10471, allowPlaybackCapture=true , packageName=com.apple.android.music
+
+================================================================================
+Run 4 (48.0 kHz - PCM_FLOAT) | Active Port ID: 7000
+================================================================================
+  2. Port ID: 5; I/O handle: 21; Latency: 85; 0x0008 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+     AUDIO_FORMAT_PCM_32_BIT; 48000; Channel mask: 0x3
+     Devices: {AUDIO_DEVICE_OUT_WIRED_HEADSET, @:}
+     Global active count: 1
+   - AudioTrack clients (1):
+      1. Port ID: 7000; Session ID: 47121; uid 10471; State: Active
+         AUDIO_FORMAT_PCM_FLOAT; 48000; Channel mask: 0x3
+         Attributes: { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_MEDIA Source: AUDIO_SOURCE_INVALID Flags: 0xa00 Tags:  }
+         Stream: 3; Flags: 00000008; Refcount: 1
+         DAP Primary Mix: 0x0
+   - Package Capture Policy:
+  - uid=10471, allowPlaybackCapture=true , packageName=com.apple.android.music
+
+================================================================================
+Run 5 (96.0 kHz - PCM_FLOAT) | Active Port ID: 6996
+================================================================================
+  2. Port ID: 5; I/O handle: 21; Latency: 85; 0x0008 (AUDIO_OUTPUT_FLAG_DEEP_BUFFER)
+     AUDIO_FORMAT_PCM_32_BIT; 48000; Channel mask: 0x3
+     Devices: {AUDIO_DEVICE_OUT_WIRED_HEADSET, @:}
+     Global active count: 1
+   - AudioTrack clients (1):
+      1. Port ID: 6996; Session ID: 47121; uid 10471; State: Active
+         AUDIO_FORMAT_PCM_FLOAT; 96000; Channel mask: 0x3
+         Attributes: { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_MEDIA Source: AUDIO_SOURCE_INVALID Flags: 0xa00 Tags:  }
+         Stream: 3; Flags: 00000008; Refcount: 1
+         DAP Primary Mix: 0x0
+   - Package Capture Policy:
+  - uid=10471, allowPlaybackCapture=true , packageName=com.apple.android.music
